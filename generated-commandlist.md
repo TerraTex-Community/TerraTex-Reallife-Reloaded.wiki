@@ -1,246 +1,246 @@
 Generated Command List 
 
-| Filename | Command | Functionname |
-|---|
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | markb | mark_Ruhe_Point_B |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | addruhe | addRuheZone |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | delRZ | destroyRuheZone |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | tcheck | tcheck_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | gp | gotopoint |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | gj | gj_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | sky | skydive_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | freeze | freeze_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | setMark | set_mark_admin |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | gotomark | gotomark_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | sau | save_all_user |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | rban | ban_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | tban | tban_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | warn | warn_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | rkick | rkick_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | goto | goto_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | gethere | gethere_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | slap | slap_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | o | occ_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | admins | admins_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | report | report_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | w | w_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | re | re_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | a | a_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | gmx | gmx_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | stopserver | shutdown_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | cleartext | clearChat_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | rcheck | check_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | setMoney | setMoney_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | forcenick | force_nickchange |
-| terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua | sdm | setplayersdm |
-| terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua | sm | savesm_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua | devin | devin_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua | irs | savein_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua | save | save_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua | gotocoord | goto_coord_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua | dim | dim_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua | sgd | saveandgetdistance_dev_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua | sga | saveandgetarea_dev_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/fun_client.lua | devmode | 
-    function ( |
-| terratex-script/terratex_reallife/ADMINSYSTEM/fun.lua | veh | veh_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/fun.lua | rveh | rveh_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/fun.lua | flip | function (thePlayer |
-| terratex-script/terratex_reallife/ADMINSYSTEM/spec.lua | spec | spec_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/spec.lua | wism | whoIsSpectatingMe |
-| terratex-script/terratex_reallife/ADMINSYSTEM/spec.lua | swismi | setWhoIsSpectatingMeInfo |
-| terratex-script/terratex_reallife/ADMINSYSTEM/waffen.lua | checkhp | checkHP_func |
-| terratex-script/terratex_reallife/ADMINSYSTEM/waffen.lua | waffenpacket | weaponPacket |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | animlist | showanimlist |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | handsup | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | wank | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | piss | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | handsup | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | ground | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | fucku | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | chat | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | taichi | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | phoneout | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | phonein | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | drunk | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | robman | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | bomb | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | getarrested | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | laugh | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | lookout | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | crossarms | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | lay | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | hide | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | vomit | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | eat | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | wave | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | slapass | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | deal | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | chairsit | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | crack | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | smoke | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | smokef | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | smokem | setAnimation |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | stopanim | stopanima |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | dance | dance_func |
-| terratex-script/terratex_reallife/ENVIRO/animation/animations.lua | animtest | anim_test |
-| terratex-script/terratex_reallife/ENVIRO/blinker/blinker_client.lua | blinker_right | blinker_right_cmd |
-| terratex-script/terratex_reallife/ENVIRO/blinker/blinker_client.lua | blinker_warn | blinker_warn_cmd |
-| terratex-script/terratex_reallife/ENVIRO/chat.lua | s | send_schreien |
-| terratex-script/terratex_reallife/ENVIRO/chat.lua | f | fluestern_schreien |
-| terratex-script/terratex_reallife/ENVIRO/chat.lua | c | car_chat |
-| terratex-script/terratex_reallife/ENVIRO/chat.lua | t | t_func |
-| terratex-script/terratex_reallife/ENVIRO/chat.lua | fc | flug_chat |
-| terratex-script/terratex_reallife/ENVIRO/enviroment.lua | ad | ad_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | renote | refresh_zeugnis |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | resetnote | reset_zeugnis |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | zeugnis | zeugnis_zeigen |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | ctest | cTest_Army |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | dtest | dTest_Army |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | gnv | mount_spawner |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | startnwt | startNewWTest |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | nIn | goInTestRegion |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua | nOut | goInTestRegion |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/army/tor.lua | defend | defend_deactivate_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | frakkasse | frakkasse_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | heal | heal_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | frakdrug | frakdrogen_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | frakmats | frakmats_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | checkblacklist | checkbyblacklist_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | setblacklist | setblacklist_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | unsetblacklist | unsetblacklist_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | blacklist | blacklist_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | showschutz | showSchutz_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua | schutzgeld | schutzgeld_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/laden_attack/attack.lua | sladen | myladen |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua | invite | invite_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua | uninvite | uninvite_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua | giverank | giverank_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua | setrechte | giveLeaderRights |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua | takerechte | takeLeaderRights |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | frisk | frisk_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | take | take_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | gov | goverment_message |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | arrest | arrest_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | m | m_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | tazer | tazer_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | grab | grab_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | tie | cuff_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | cuff | cuff_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | su | su_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | delstvo | delstvo_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | stvo | stvo_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | wanteds | wanteds_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | clear | clear_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | ticket | ticket_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua | sos | sos_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/blitzer.lua | dblitzer | dblitzer_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/blitzer.lua | sblitzer | sblitzer_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/knast.lua | jailtime | jailtime_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/knast.lua | checkjailtime | checkjailtime_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/rearm.lua | swat | swat_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/rearm.lua | duty | duty_cop_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/tor.lua | mv | openPDDoor |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/medics/medics_cars.lua | duty | handlerMedicDuty |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/news/newscommands.lua | n | news_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/news/newscommands.lua | adgs | adgs_cmd |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/news/newscommands.lua | stopfind | StopFindPlayer |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/respawn_functions.lua | respawn | respawnNoobCars |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/sharkracer/racer_cmd_client.lua | quickrace | showRacershowGUI |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua | tg | taxiget_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua | tgnext | tgnext_cmd |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua | taxilist | listAllTaxiRequests |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua | duty | taxi_duty |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua | taxi | taxi_cmd |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua | stm | stm_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua | tarif | tarif_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua | tlicht | taxilight_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_vehicles.lua | settarif | setTarif_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_vehicles.lua | setgrundtarif | setGrundTarif_func |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxishow_client.lua | staxi | showtaxishowGUI |
-| terratex-script/terratex_reallife/ENVIRO/fraktionen/theblackaliens/theblacks.lua | tarn | activateTarnung |
-| terratex-script/terratex_reallife/ENVIRO/hufeisen/hufeisen_client.lua | testhuf | testhufeisen_func |
-| terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua | use | use_func |
-| terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua | dice | dice_func |
-| terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua | Würfel | dice_func |
-| terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua | lotto | lotto_func |
-| terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua | jackpot | jackpot_func |
-| terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua | pass | pass_cmd |
-| terratex-script/terratex_reallife/ENVIRO/interaktionen/settings_client.lua | settings | settings_show |
-| terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua | hangup | hangup_func |
-| terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua | togglephone | togglephone_func |
-| terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua | service | showServiceNummern |
-| terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua | call | call_func |
-| terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua | sms | sms_func |
-| terratex-script/terratex_reallife/ENVIRO/jobs/anwalt/anwalt_command.lua | free | anwalt_free_func |
-| terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/busfahrer_server.lua | busstart | startbus_cmd |
-| terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/haltestellen_manager.lua | setRoute | setRoute |
-| terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/haltestellen_manager.lua | Hadd | addHaltestelle |
-| terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/haltestellen_manager.lua | HsetName | HsetName |
-| terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/haltestellen_manager.lua | Hprint | printHaltestellenInFile |
-| terratex-script/terratex_reallife/ENVIRO/jobs/hitman/hitman_commands.lua | kopfgeld | contract_func |
-| terratex-script/terratex_reallife/ENVIRO/jobs/hitman/hitman_commands.lua | contracts | contracts_func |
-| terratex-script/terratex_reallife/ENVIRO/jobs/hotdog/hotdog_server.lua | hotdogs | hotdogs_func |
-| terratex-script/terratex_reallife/ENVIRO/jobs/job.lua | quitjob | quitjob_func |
-| terratex-script/terratex_reallife/ENVIRO/jobs/job.lua | jobhelp | jobhelp_func |
-| terratex-script/terratex_reallife/ENVIRO/jobs/job.lua | sethitman | sethitman_func |
-| terratex-script/terratex_reallife/ENVIRO/jobs/meeresreinigung/meeresreinigung_server.lua | stopboot | stopboot_func |
-| terratex-script/terratex_reallife/ENVIRO/kirche/kirche_client.lua | heirat | startHeirat |
-| terratex-script/terratex_reallife/ENVIRO/premium/premium.lua | zeit | timestamp_func |
-| terratex-script/terratex_reallife/ENVIRO/premium/premium.lua | time | timestamp_func |
-| terratex-script/terratex_reallife/ENVIRO/premium/premium.lua | buypremium | buyPremium_func |
-| terratex-script/terratex_reallife/ENVIRO/premium/premium.lua | healme | healme_func |
-| terratex-script/terratex_reallife/ENVIRO/premium/premium.lua | pcolor | pColor_func |
-| terratex-script/terratex_reallife/ENVIRO/premium/premium.lua | setcolor | setColor_func |
-| terratex-script/terratex_reallife/ENVIRO/spawn_kill_system/kill.lua | setdeath | setDeath_command_func |
-| terratex-script/terratex_reallife/ENVIRO/spawn_kill_system/kill.lua | showdeath | showdeath_func |
-| terratex-script/terratex_reallife/ENVIRO/terralapptapp/gps_resource/client.lua | path2 | 
-	function (command |
-| terratex-script/terratex_reallife/SYSTEM/antisystem/anti_admin_client.lua | lollol2 | lollol2 |
-| terratex-script/terratex_reallife/SYSTEM/banksys/banksys.lua | betteln | betteln_func |
-| terratex-script/terratex_reallife/SYSTEM/bizsys/loadBiz.lua | sellbizto | sellbizto_func |
-| terratex-script/terratex_reallife/SYSTEM/bizsys/loadBiz.lua | bizhelp | bizhelp_func |
-| terratex-script/terratex_reallife/SYSTEM/bizsys/loadBiz.lua | sellbiz | sellbiz_func |
-| terratex-script/terratex_reallife/SYSTEM/bizsys/loadBiz.lua | buybiz | buybiz_func |
-| terratex-script/terratex_reallife/SYSTEM/clicksys_client.lua | click | click_func |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | in | in_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | out | out_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | givehouse | givehouse_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | sellhouse | sellhouse_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | hlock | hlock_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | buyhouse | buyhouse_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | hmoney | hkasse_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | hkasse | hkasse_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | hausgleich | hausgleich_func |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | rent | rent_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | unrent | unrent_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua | setrent | setrent_cmdfunc |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/hwunsch.lua | gotoWunsch | gotowunsch_func |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/hwunsch.lua | deletewunsch | deletewunsch_func |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/hwunsch.lua | deletelastwunsch | deletelastwunsch |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/hwunsch.lua | gotonextWunsch | gotonextwunsch_func |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua | addhouse | haussys_addNewHouse_func |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua | delhouse | haussys_deleteHouse_func |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua | takehouse | haussys_deleteHouse_func |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua | gotoh | haussys_gotoh |
-| terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua | ir | haussys_ir |
-| terratex-script/terratex_reallife/SYSTEM/loggingsys.lua | multiacc | multiacc_func |
-| terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua | upgradeprestigeInfo | infoPrestige_func |
-| terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua | upi | infoPrestige_func |
-| terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua | sellprestige | sellprestige_func |
-| terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua | giveprestige | sellprestigeto_func |
-| terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua | buyprestige | buyprestige_func |
-| terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua | addprestige | addPrestige_func |
-| terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua | pt | prestigeTest |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | eject | eject_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | carfind | carfind_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | reloadCarsDB | reloadCarsDB_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | park | park_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | lock | lock_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | towveh | towveh_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | vehhelp | vehhelp_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | deletecar | deletecar_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua | sellcar | sellcar_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/tacho/tacho_client.lua | settempo | setTempoSpeedCMD_func |
-| terratex-script/terratex_reallife/SYSTEM/vehsys/tacho/tacho_client.lua | tmp | setSpeedo |
-| terratex-script/terratex_reallife/USER/payday/sozialstatus.lua | social | showSozialStatus |
+<table><tr><th> Filename </th><th> Command </th><th> Functionname </th></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>markb</td><td>mark_Ruhe_Point_B</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>addruhe</td><td>addRuheZone</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>delRZ</td><td>destroyRuheZone</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>tcheck</td><td>tcheck_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>gp</td><td>gotopoint</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>gj</td><td>gj_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>sky</td><td>skydive_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>freeze</td><td>freeze_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>setMark</td><td>set_mark_admin</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>gotomark</td><td>gotomark_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>sau</td><td>save_all_user</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>rban</td><td>ban_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>tban</td><td>tban_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>warn</td><td>warn_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>rkick</td><td>rkick_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>goto</td><td>goto_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>gethere</td><td>gethere_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>slap</td><td>slap_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>o</td><td>occ_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>admins</td><td>admins_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>report</td><td>report_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>w</td><td>w_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>re</td><td>re_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>a</td><td>a_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>gmx</td><td>gmx_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>stopserver</td><td>shutdown_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>cleartext</td><td>clearChat_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>rcheck</td><td>check_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>setMoney</td><td>setMoney_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>forcenick</td><td>force_nickchange</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/bansys.lua</td><td>sdm</td><td>setplayersdm</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua</td><td>sm</td><td>savesm_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua</td><td>devin</td><td>devin_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua</td><td>irs</td><td>savein_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua</td><td>save</td><td>save_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua</td><td>gotocoord</td><td>goto_coord_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua</td><td>dim</td><td>dim_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua</td><td>sgd</td><td>saveandgetdistance_dev_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/development_func.lua</td><td>sga</td><td>saveandgetarea_dev_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/fun_client.lua</td><td>devmode</td><td>
+    function (</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/fun.lua</td><td>veh</td><td>veh_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/fun.lua</td><td>rveh</td><td>rveh_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/fun.lua</td><td>flip</td><td>function (thePlayer</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/spec.lua</td><td>spec</td><td>spec_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/spec.lua</td><td>wism</td><td>whoIsSpectatingMe</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/spec.lua</td><td>swismi</td><td>setWhoIsSpectatingMeInfo</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/waffen.lua</td><td>checkhp</td><td>checkHP_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/waffen.lua</td><td>waffenpacket</td><td>weaponPacket</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>animlist</td><td>showanimlist</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>handsup</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>wank</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>piss</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>handsup</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>ground</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>fucku</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>chat</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>taichi</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>phoneout</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>phonein</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>drunk</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>robman</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>bomb</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>getarrested</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>laugh</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>lookout</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>crossarms</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>lay</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>hide</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>vomit</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>eat</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>wave</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>slapass</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>deal</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>chairsit</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>crack</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>smoke</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>smokef</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>smokem</td><td>setAnimation</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>stopanim</td><td>stopanima</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>dance</td><td>dance_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/animation/animations.lua</td><td>animtest</td><td>anim_test</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/blinker/blinker_client.lua</td><td>blinker_right</td><td>blinker_right_cmd</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/blinker/blinker_client.lua</td><td>blinker_warn</td><td>blinker_warn_cmd</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/chat.lua</td><td>s</td><td>send_schreien</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/chat.lua</td><td>f</td><td>fluestern_schreien</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/chat.lua</td><td>c</td><td>car_chat</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/chat.lua</td><td>t</td><td>t_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/chat.lua</td><td>fc</td><td>flug_chat</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/enviroment.lua</td><td>ad</td><td>ad_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>renote</td><td>refresh_zeugnis</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>resetnote</td><td>reset_zeugnis</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>zeugnis</td><td>zeugnis_zeigen</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>ctest</td><td>cTest_Army</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>dtest</td><td>dTest_Army</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>gnv</td><td>mount_spawner</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>startnwt</td><td>startNewWTest</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>nIn</td><td>goInTestRegion</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/noten.lua</td><td>nOut</td><td>goInTestRegion</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/army/tor.lua</td><td>defend</td><td>defend_deactivate_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>frakkasse</td><td>frakkasse_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>heal</td><td>heal_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>frakdrug</td><td>frakdrogen_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>frakmats</td><td>frakmats_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>checkblacklist</td><td>checkbyblacklist_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>setblacklist</td><td>setblacklist_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>unsetblacklist</td><td>unsetblacklist_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>blacklist</td><td>blacklist_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>showschutz</td><td>showSchutz_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/fraktion.lua</td><td>schutzgeld</td><td>schutzgeld_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/laden_attack/attack.lua</td><td>sladen</td><td>myladen</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua</td><td>invite</td><td>invite_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua</td><td>uninvite</td><td>uninvite_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua</td><td>giverank</td><td>giverank_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua</td><td>setrechte</td><td>giveLeaderRights</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/leadercommands.lua</td><td>takerechte</td><td>takeLeaderRights</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>frisk</td><td>frisk_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>take</td><td>take_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>gov</td><td>goverment_message</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>arrest</td><td>arrest_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>m</td><td>m_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>tazer</td><td>tazer_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>grab</td><td>grab_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>tie</td><td>cuff_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>cuff</td><td>cuff_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>su</td><td>su_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>delstvo</td><td>delstvo_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>stvo</td><td>stvo_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>wanteds</td><td>wanteds_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>clear</td><td>clear_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>ticket</td><td>ticket_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/arrest.lua</td><td>sos</td><td>sos_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/blitzer.lua</td><td>dblitzer</td><td>dblitzer_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/blitzer.lua</td><td>sblitzer</td><td>sblitzer_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/knast.lua</td><td>jailtime</td><td>jailtime_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/knast.lua</td><td>checkjailtime</td><td>checkjailtime_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/rearm.lua</td><td>swat</td><td>swat_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/rearm.lua</td><td>duty</td><td>duty_cop_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/lspd/tor.lua</td><td>mv</td><td>openPDDoor</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/medics/medics_cars.lua</td><td>duty</td><td>handlerMedicDuty</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/news/newscommands.lua</td><td>n</td><td>news_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/news/newscommands.lua</td><td>adgs</td><td>adgs_cmd</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/news/newscommands.lua</td><td>stopfind</td><td>StopFindPlayer</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/respawn_functions.lua</td><td>respawn</td><td>respawnNoobCars</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/sharkracer/racer_cmd_client.lua</td><td>quickrace</td><td>showRacershowGUI</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua</td><td>tg</td><td>taxiget_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua</td><td>tgnext</td><td>tgnext_cmd</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua</td><td>taxilist</td><td>listAllTaxiRequests</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua</td><td>duty</td><td>taxi_duty</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua</td><td>taxi</td><td>taxi_cmd</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua</td><td>stm</td><td>stm_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua</td><td>tarif</td><td>tarif_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_command.lua</td><td>tlicht</td><td>taxilight_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_vehicles.lua</td><td>settarif</td><td>setTarif_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxi_vehicles.lua</td><td>setgrundtarif</td><td>setGrundTarif_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/taxi/taxishow_client.lua</td><td>staxi</td><td>showtaxishowGUI</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/fraktionen/theblackaliens/theblacks.lua</td><td>tarn</td><td>activateTarnung</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/hufeisen/hufeisen_client.lua</td><td>testhuf</td><td>testhufeisen_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>use</td><td>use_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>dice</td><td>dice_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>Würfel</td><td>dice_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>lotto</td><td>lotto_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>jackpot</td><td>jackpot_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>pass</td><td>pass_cmd</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/settings_client.lua</td><td>settings</td><td>settings_show</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua</td><td>hangup</td><td>hangup_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua</td><td>togglephone</td><td>togglephone_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua</td><td>service</td><td>showServiceNummern</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua</td><td>call</td><td>call_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua</td><td>sms</td><td>sms_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/anwalt/anwalt_command.lua</td><td>free</td><td>anwalt_free_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/busfahrer_server.lua</td><td>busstart</td><td>startbus_cmd</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/haltestellen_manager.lua</td><td>setRoute</td><td>setRoute</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/haltestellen_manager.lua</td><td>Hadd</td><td>addHaltestelle</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/haltestellen_manager.lua</td><td>HsetName</td><td>HsetName</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/busfahrer/haltestellen_manager.lua</td><td>Hprint</td><td>printHaltestellenInFile</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/hitman/hitman_commands.lua</td><td>kopfgeld</td><td>contract_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/hitman/hitman_commands.lua</td><td>contracts</td><td>contracts_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/hotdog/hotdog_server.lua</td><td>hotdogs</td><td>hotdogs_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/job.lua</td><td>quitjob</td><td>quitjob_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/job.lua</td><td>jobhelp</td><td>jobhelp_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/job.lua</td><td>sethitman</td><td>sethitman_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/jobs/meeresreinigung/meeresreinigung_server.lua</td><td>stopboot</td><td>stopboot_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/kirche/kirche_client.lua</td><td>heirat</td><td>startHeirat</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/premium/premium.lua</td><td>zeit</td><td>timestamp_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/premium/premium.lua</td><td>time</td><td>timestamp_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/premium/premium.lua</td><td>buypremium</td><td>buyPremium_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/premium/premium.lua</td><td>healme</td><td>healme_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/premium/premium.lua</td><td>pcolor</td><td>pColor_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/premium/premium.lua</td><td>setcolor</td><td>setColor_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/spawn_kill_system/kill.lua</td><td>setdeath</td><td>setDeath_command_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/spawn_kill_system/kill.lua</td><td>showdeath</td><td>showdeath_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/terralapptapp/gps_resource/client.lua</td><td>path2</td><td>
+	function (command</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/antisystem/anti_admin_client.lua</td><td>lollol2</td><td>lollol2</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/banksys/banksys.lua</td><td>betteln</td><td>betteln_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/bizsys/loadBiz.lua</td><td>sellbizto</td><td>sellbizto_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/bizsys/loadBiz.lua</td><td>bizhelp</td><td>bizhelp_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/bizsys/loadBiz.lua</td><td>sellbiz</td><td>sellbiz_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/bizsys/loadBiz.lua</td><td>buybiz</td><td>buybiz_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/clicksys_client.lua</td><td>click</td><td>click_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>in</td><td>in_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>out</td><td>out_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>givehouse</td><td>givehouse_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>sellhouse</td><td>sellhouse_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>hlock</td><td>hlock_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>buyhouse</td><td>buyhouse_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>hmoney</td><td>hkasse_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>hkasse</td><td>hkasse_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>hausgleich</td><td>hausgleich_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>rent</td><td>rent_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>unrent</td><td>unrent_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/commands.lua</td><td>setrent</td><td>setrent_cmdfunc</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/hwunsch.lua</td><td>gotoWunsch</td><td>gotowunsch_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/hwunsch.lua</td><td>deletewunsch</td><td>deletewunsch_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/hwunsch.lua</td><td>deletelastwunsch</td><td>deletelastwunsch</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/hwunsch.lua</td><td>gotonextWunsch</td><td>gotonextwunsch_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua</td><td>addhouse</td><td>haussys_addNewHouse_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua</td><td>delhouse</td><td>haussys_deleteHouse_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua</td><td>takehouse</td><td>haussys_deleteHouse_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua</td><td>gotoh</td><td>haussys_gotoh</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/haussys/haussystem_neu/system.lua</td><td>ir</td><td>haussys_ir</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/loggingsys.lua</td><td>multiacc</td><td>multiacc_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua</td><td>upgradeprestigeInfo</td><td>infoPrestige_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua</td><td>upi</td><td>infoPrestige_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua</td><td>sellprestige</td><td>sellprestige_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua</td><td>giveprestige</td><td>sellprestigeto_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua</td><td>buyprestige</td><td>buyprestige_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua</td><td>addprestige</td><td>addPrestige_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua</td><td>pt</td><td>prestigeTest</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>eject</td><td>eject_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>carfind</td><td>carfind_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>reloadCarsDB</td><td>reloadCarsDB_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>park</td><td>park_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>lock</td><td>lock_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>towveh</td><td>towveh_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>vehhelp</td><td>vehhelp_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>deletecar</td><td>deletecar_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>sellcar</td><td>sellcar_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/tacho/tacho_client.lua</td><td>settempo</td><td>setTempoSpeedCMD_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/tacho/tacho_client.lua</td><td>tmp</td><td>setSpeedo</td></tr>
+<tr><td>terratex-script/terratex_reallife/USER/payday/sozialstatus.lua</td><td>social</td><td>showSozialStatus</td></tr>
+</table>
