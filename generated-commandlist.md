@@ -1,4 +1,4 @@
-Generated Command List on Wed Aug 03 2016 17:10:00 GMT+0200 (CEST)
+Generated Command List on Wed Aug 03 2016 17:33:23 GMT+0200 (CEST)
 
 <table><tr><th> Filename </th><th> Command </th><th> Functionname </th></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/chat.lua</td><td>a</td><td>a_func</td></tr>
@@ -219,7 +219,6 @@ Generated Command List on Wed Aug 03 2016 17:10:00 GMT+0200 (CEST)
 <tr><td>terratex-script/terratex_reallife/SYSTEM/prestigesys/prestige_load.lua</td><td>addprestige</td><td>addPrestige_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>eject</td><td>eject_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>carfind</td><td>carfind_func</td></tr>
-<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>reloadCarsDB</td><td>reloadCarsDB_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>park</td><td>park_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>lock</td><td>lock_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>towveh</td><td>towveh_func</td></tr>
