@@ -1,4 +1,4 @@
-Generated Command List on Sun Aug 14 2016 15:52:52 GMT+0200 (CEST)
+Generated Command List on Sun Aug 14 2016 16:03:21 GMT+0200 (CEST)
 
 <table><tr><th> Filename </th><th> Command </th><th> Functionname </th></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/chat.lua</td><td>a</td><td>a_func</td></tr>
@@ -37,7 +37,7 @@ Generated Command List on Sun Aug 14 2016 15:52:52 GMT+0200 (CEST)
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/spec.lua</td><td>wism</td><td>whoIsSpectatingMe</td></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/spec.lua</td><td>swismi</td><td>setWhoIsSpectatingMeInfo</td></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/teleports.lua</td><td>gp</td><td>gotopoint</td></tr>
-<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/teleports.lua</td><td>setMark</td><td>set_mark_admin</td></tr>
+<tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/teleports.lua</td><td>setmark</td><td>set_mark_admin</td></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/teleports.lua</td><td>gotomark</td><td>gotomark_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/teleports.lua</td><td>goto</td><td>goto_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/teleports.lua</td><td>gethere</td><td>gethere_func</td></tr>
