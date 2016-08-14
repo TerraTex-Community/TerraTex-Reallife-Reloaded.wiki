@@ -1,4 +1,4 @@
-Generated Command List on Sat Aug 13 2016 08:02:52 GMT+0200 (CEST)
+Generated Command List on Sun Aug 14 2016 15:46:31 GMT+0200 (CEST)
 
 <table><tr><th> Filename </th><th> Command </th><th> Functionname </th></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/chat.lua</td><td>a</td><td>a_func</td></tr>
