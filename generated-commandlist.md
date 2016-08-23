@@ -1,4 +1,4 @@
-Generated Command List on Tue Aug 23 2016 03:18:04 GMT+0200 (CEST)
+Generated Command List on Tue Aug 23 2016 15:07:04 GMT+0200 (CEST)
 
 <table><tr><th> Filename </th><th> Command </th><th> Functionname </th></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/chat.lua</td><td>a</td><td>a_func</td></tr>
@@ -158,6 +158,7 @@ Generated Command List on Tue Aug 23 2016 03:18:04 GMT+0200 (CEST)
 <tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>lotto</td><td>lotto_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>jackpot</td><td>jackpot_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>pass</td><td>pass_cmd</td></tr>
+<tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/inventar.lua</td><td>testdrug</td><td>function (thePlayer</td></tr>
 <tr><td>terratex-script/terratex_reallife/ENVIRO/interaktionen/settings_client.lua</td><td>settings</td><td>settings_show</td></tr>
 <tr><td>terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua</td><td>hangup</td><td>hangup_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/ENVIRO/inventar_new/mobilephone/mobile_old.lua</td><td>togglephone</td><td>togglephone_func</td></tr>
