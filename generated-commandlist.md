@@ -1,4 +1,4 @@
-Generated Command List on Fri Aug 26 2016 18:50:09 GMT+0200 (CEST)
+Generated Command List on Fri Aug 26 2016 19:18:20 GMT+0200 (CEST)
 
 <table><tr><th> Filename </th><th> Command </th><th> Functionname </th></tr>
 <tr><td>terratex-script/terratex_reallife/ADMINSYSTEM/chat.lua</td><td>a</td><td>a_func</td></tr>
@@ -224,6 +224,7 @@ Generated Command List on Fri Aug 26 2016 18:50:09 GMT+0200 (CEST)
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>towveh</td><td>towveh_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>vehhelp</td><td>vehhelp_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>deletecar</td><td>deletecar_func</td></tr>
+<tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>givecar</td><td>givecar_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/privCarCommands.lua</td><td>sellcar</td><td>sellcar_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/tacho/tacho_client.lua</td><td>settempo</td><td>setTempoSpeedCMD_func</td></tr>
 <tr><td>terratex-script/terratex_reallife/SYSTEM/vehsys/tacho/tacho_client.lua</td><td>tmp</td><td>setSpeedo</td></tr>
